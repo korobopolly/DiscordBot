@@ -1,7 +1,7 @@
 {
   "name": "discord-utility-bot",
   "version": "1.0.0",
-  "description": "Discord utility bot with search features",
+  "description": "Discord message management bot",
   "main": "index.js",
   "scripts": {
     "start": "node index.js",
@@ -9,9 +9,7 @@
   },
   "dependencies": {
     "discord.js": "^14.14.1",
-    "dotenv": "^16.3.1",
-    "node-fetch": "^2.7.0",
-    "cheerio": "^1.0.0-rc.12"
+    "dotenv": "^16.3.1"
   },
   "engines": {
     "node": ">=18.0.0"
