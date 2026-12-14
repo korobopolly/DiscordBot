@@ -48,12 +48,12 @@ After=network.target
 Type=simple
 User=$CURRENT_USER
 WorkingDirectory=$BOT_DIR
-ExecStart=$NODE_PATH --watch index.js
+ExecStart=$NODE_PATH index.js
 Restart=always
 RestartSec=10
 StandardOutput=journal
 StandardError=journal
-Environment=NODE_ENV=development
+Environment=NODE_ENV=production
 
 [Install]
 WantedBy=multi-user.target

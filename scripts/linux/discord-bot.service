@@ -7,12 +7,12 @@ Wants=network-online.target
 Type=simple
 User=__USER__
 WorkingDirectory=__WORKDIR__
-ExecStart=__NODE__ --watch index.js
+ExecStart=__NODE__ index.js
 Restart=always
 RestartSec=10
 StandardOutput=journal
 StandardError=journal
-Environment=NODE_ENV=development
+Environment=NODE_ENV=production
 
 [Install]
 WantedBy=multi-user.target
